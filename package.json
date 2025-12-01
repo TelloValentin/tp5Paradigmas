@@ -1,0 +1,8 @@
+{
+  "name": "superheroes-logicjs",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "logicjs": "^0.2.1"
+  }
+}j
